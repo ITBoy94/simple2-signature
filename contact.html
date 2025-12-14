@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple² — Tech Help & Tutoring | Contact</title>
+  <meta name="description" content="Contact Simple² for tech help, tutoring, and support.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <nav class="navbar" role="navigation" aria-label="Primary">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Simple² Home">
+        <span class="logo" aria-hidden="true"></span> Simple²
+      </a>
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu & Pricing</a></li>
+        <li><a href="services.html">Support & Services</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header" role="banner" style="background:
+    linear-gradient(180deg, rgba(3,7,18,.2), rgba(3,7,18,.7)),
+    url('images/mouse-hand.jpg') center/cover no-repeat;">
+    <div class="site-title-wrap">
+      <h1 class="site-title">Contact Simple²</h1>
+      <p class="site-subtitle">Quick message, quick help.</p>
+    </div>
+  </header>
+
+  
+  <main id="main" class="container" role="main">
+    <section class="section">
+      <h2>Send a message</h2>
+      <p class="lead">
+        If you’re not sure what you need, that’s totally fine. Fill this out and I’ll reply with the next best step.
+        This form checks your info before it sends (email + zip), and it automatically fixes capitalization for names and city.
+      </p>
+    </section>
+
+    <section class="section">
+      <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="firstName">First Name<span aria-hidden="true">*</span></label>
+            <input id="firstName" name="firstName" type="text" required minlength="2" maxlength="40"
+                   autocomplete="given-name" placeholder="Derek">
+            <div class="form-error" id="errFirstName" aria-live="polite"></div>
+          </div>
+
+          <div class="form-field">
+            <label for="lastName">Last Name<span aria-hidden="true">*</span></label>
+            <input id="lastName" name="lastName" type="text" required minlength="2" maxlength="40"
+                   autocomplete="family-name" placeholder="Goodwin">
+            <div class="form-error" id="errLastName" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="city">City<span aria-hidden="true">*</span></label>
+            <input id="city" name="city" type="text" required minlength="2" maxlength="60"
+                   autocomplete="address-level2" placeholder="Boston">
+            <div class="form-error" id="errCity" aria-live="polite"></div>
+          </div>
+
+          <div class="form-field">
+            <label for="zip">ZIP Code<span aria-hidden="true">*</span></label>
+            <input id="zip" name="zip" type="text" inputmode="numeric" required
+                   placeholder="02119" aria-describedby="zipHint">
+            <small class="hint" id="zipHint">Use 5 digits (e.g., 02119) or ZIP+4 (e.g., 02119-1234).</small>
+            <div class="form-error" id="errZip" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">Email Address<span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            <div class="form-error" id="errEmail" aria-live="polite"></div>
+          </div>
+
+          <div class="form-field">
+            <label for="reason">Reason for contacting<span aria-hidden="true">*</span></label>
+            <select id="reason" name="reason" required>
+              <option value="">-- Choose one --</option>
+              <option value="support">Tech support</option>
+              <option value="tutoring">Tutoring / lessons</option>
+              <option value="setup">Device or Wi‑Fi setup</option>
+              <option value="other">Other</option>
+            </select>
+            <div class="form-error" id="errReason" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message<span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000"
+                    placeholder="Tell me what’s going on (example: Wi‑Fi keeps dropping, laptop is slow, need help with Excel, etc.)"></textarea>
+          <div class="form-error" id="errMessage" aria-live="polite"></div>
+        </div>
+
+        <div class="form-field">
+          <label class="checkbox-label">
+            <input type="checkbox" id="terms" name="terms" required>
+            I agree to be contacted about this request.
+          </label>
+          <div class="form-error" id="errTerms" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="muted" style="margin-top:10px;">
+          Note: This is a class project form. It validates on the client side and does not submit to a live database.
+        </p>
+      </form>
+    </section>
+  </main>
+
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Simple² — Built for ITC2400 Signature Assignment.</p>
+      <p class="muted">Live site: <span class="muted">https://YOUR-USERNAME.github.io/YOUR-REPO/</span></p>
+      <p class="muted">This form uses HTML5 client‑side validation (required fields, patterns, and types).</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/form.js"></script>
+</body>
+</html>
